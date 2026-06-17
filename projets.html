@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projets - Ilman</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <a href="index.html" class="logo">ILMAN</a>
+
+  <nav>
+    <a href="about.html" data-fr="À propos" data-en="About">À propos</a>
+    <a href="projets.html" data-fr="Projets" data-en="Projects">Projets</a>
+    <a href="competences.html" data-fr="Compétences" data-en="Skills">Compétences</a>
+    <a href="experiences.html" data-fr="Expériences" data-en="Experience">Expériences</a>
+    <a href="contact.html" data-fr="Contact" data-en="Contact">Contact</a>
+  </nav>
+
+  <div class="lang-switch">
+    <button onclick="setLanguage('fr')">FR</button>
+    <span>/</span>
+    <button onclick="setLanguage('en')">EN</button>
+  </div>
+</header>
+
+<main class="page">
+
+  <section class="projects-hero">
+    <div>
+      <p class="small-title"
+         data-fr="Sélection de projets"
+         data-en="Selected projects">
+        Sélection de projets
+      </p>
+
+      <h2 data-fr="Projets" data-en="Projects">
+        Projets
+      </h2>
+
+      <p
+        data-fr="Cette page présente une sélection de projets réalisés pendant ma formation en BUT Réseaux et Télécommunications. J’ai choisi ces projets car ils montrent des aspects différents de mon parcours : l’intégration d’un système embarqué, les télécommunications, les objets connectés et la communication professionnelle."
+        data-en="This page presents a selection of projects completed during my Networks and Telecommunications degree. I chose these projects because they show different parts of my journey: embedded system integration, telecommunications, connected objects and professional communication.">
+        Cette page présente une sélection de projets réalisés pendant ma formation en BUT Réseaux et Télécommunications. J’ai choisi ces projets car ils montrent des aspects différents de mon parcours : l’intégration d’un système embarqué, les télécommunications, les objets connectés et la communication professionnelle.
+      </p>
+    </div>
+
+    <aside class="project-summary">
+      <p data-fr="Filtrer les projets" data-en="Filter projects">
+        Filtrer les projets
+      </p>
+
+      <button class="filter-btn active"
+              onclick="filterProjects('all', this)"
+              data-fr="Tous les projets"
+              data-en="All projects">
+        Tous les projets
+      </button>
+
+      <button class="filter-btn"
+              onclick="filterProjects('technique', this)"
+              data-fr="Projets techniques"
+              data-en="Technical projects">
+        Projets techniques
+      </button>
+
+      <button class="filter-btn"
+              onclick="filterProjects('non-technique', this)"
+              data-fr="Projet non technique"
+              data-en="Non-technical project">
+        Projet non technique
+      </button>
+    </aside>
+  </section>
+
+  <section class="category" id="selected-projects">
+    <h3 data-fr="Mes projets sélectionnés" data-en="Selected projects">
+      Mes projets sélectionnés
+    </h3>
+
+    <div class="cards">
+
+      <article class="card project-card" data-category="technique">
+        <img src="images/thales.jpg" alt="Système de capture photo sur Raspberry Pi">
+
+        <h3 data-fr="Système de capture photo sur Raspberry Pi"
+            data-en="Photo capture system on Raspberry Pi">
+          Système de capture photo sur Raspberry Pi
+        </h3>
+
+        <p data-fr="Projet THALES16 : intégration d’un Raspberry Pi, d’une caméra, de scripts et d’une interface web."
+           data-en="THALES16 project: integration of a Raspberry Pi, a camera, scripts and a web interface.">
+          Projet THALES16 : intégration d’un Raspberry Pi, d’une caméra, de scripts et d’une interface web.
+        </p>
+
+        <a href="thales.html"
+           data-fr="Lire la fiche →"
+           data-en="Read the project page →">
+          Lire la fiche →
+        </a>
+      </article>
+
+
+      <article class="card project-card" data-category="non-technique">
+        <img src="images/r211.jpg" alt="Interview d’un professionnel des Réseaux et Télécommunications">
+
+        <h3 data-fr="Interview d’un professionnel des R&T"
+            data-en="Interview with a Networks and Telecommunications professional">
+          Interview d’un professionnel des R&T
+        </h3>
+
+        <p data-fr="Projet R211 : prise de contact, préparation d’une interview métier, réalisation d’un poster et soutenance orale."
+           data-en="R211 project: professional contact, interview preparation, poster creation and oral presentation.">
+          Projet R211 : prise de contact, préparation d’une interview métier, réalisation d’un poster et soutenance orale.
+        </p>
+
+        <a href="r211.html"
+           data-fr="Lire la fiche →"
+           data-en="Read the project page →">
+          Lire la fiche →
+        </a>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p data-fr="© 2026 Ilman — Portfolio BUT Réseaux et Télécommunications"
+     data-en="© 2026 Ilman — Networks and Telecommunications Portfolio">
+    © 2026 Ilman — Portfolio BUT Réseaux et Télécommunications
+  </p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

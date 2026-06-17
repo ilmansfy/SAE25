@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compétences - Ilman</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <a href="index.html" class="logo">ILMAN</a>
+
+  <nav>
+    <a href="about.html" data-fr="À propos" data-en="About">À propos</a>
+    <a href="projets.html" data-fr="Projets" data-en="Projects">Projets</a>
+    <a href="competences.html" data-fr="Compétences" data-en="Skills">Compétences</a>
+    <a href="experiences.html" data-fr="Expériences" data-en="Experience">Expériences</a>
+    <a href="contact.html" data-fr="Contact" data-en="Contact">Contact</a>
+  </nav>
+
+  <div class="lang-switch">
+    <button onclick="setLanguage('fr')">FR</button>
+    <span>/</span>
+    <button onclick="setLanguage('en')">EN</button>
+  </div>
+</header>
+
+<main class="page fiche">
+
+  <p class="small-title"
+     data-fr="Savoir-faire"
+     data-en="Skills">
+    Savoir-faire
+  </p>
+
+  <h2 data-fr="Compétences" data-en="Skills">
+    Compétences
+  </h2>
+
+  <p
+    data-fr="Cette section présente les compétences que j’ai commencé à développer pendant ma formation en BUT Réseaux et Télécommunications. Elles viennent principalement des travaux pratiques, des SAE et des projets réalisés en groupe."
+    data-en="This section presents the skills I have started to develop during my Networks and Telecommunications degree. They mainly come from practical work, SAE projects and group projects.">
+    Cette section présente les compétences que j’ai commencé à développer pendant ma formation en BUT Réseaux et Télécommunications. Elles viennent principalement des travaux pratiques, des SAE et des projets réalisés en groupe.
+  </p>
+
+  <section class="skills-grid">
+
+    <article class="skill-card">
+      <h3 data-fr="Réseaux" data-en="Networks">
+        Réseaux
+      </h3>
+
+      <p
+        data-fr="Configuration de réseaux locaux, adressage IP, VLAN, routage, tests de connectivité et analyse de problèmes réseau."
+        data-en="Configuration of local networks, IP addressing, VLANs, routing, connectivity tests and analysis of network issues.">
+        Configuration de réseaux locaux, adressage IP, VLAN, routage, tests de connectivité et analyse de problèmes réseau.
+      </p>
+    </article>
+
+    <article class="skill-card">
+      <h3 data-fr="Systèmes et services" data-en="Systems and services">
+        Systèmes et services
+      </h3>
+
+      <p
+        data-fr="Utilisation de Linux, configuration de services, manipulation de fichiers, travail en ligne de commande et premières expériences avec Raspberry Pi."
+        data-en="Use of Linux, service configuration, file management, command-line work and first experiences with Raspberry Pi.">
+        Utilisation de Linux, configuration de services, manipulation de fichiers, travail en ligne de commande et premières expériences avec Raspberry Pi.
+      </p>
+    </article>
+
+    <article class="skill-card">
+      <h3 data-fr="Développement web" data-en="Web development">
+        Développement web
+      </h3>
+
+      <p
+        data-fr="Création de pages web en HTML et CSS, développement de pages dynamiques avec PHP et utilisation de bases de données MySQL."
+        data-en="Creation of web pages with HTML and CSS, development of dynamic pages with PHP and use of MySQL databases.">
+        Création de pages web en HTML et CSS, développement de pages dynamiques avec PHP et utilisation de bases de données MySQL.
+      </p>
+    </article>
+
+    <article class="skill-card">
+      <h3 data-fr="IoT et systèmes embarqués" data-en="IoT and embedded systems">
+        IoT et systèmes embarqués
+      </h3>
+
+      <p
+        data-fr="Découverte de projets liés aux objets connectés, à la communication LoRa, au Raspberry Pi et à l’intégration entre matériel et logiciel."
+        data-en="Introduction to projects related to connected objects, LoRa communication, Raspberry Pi and hardware/software integration.">
+        Découverte de projets liés aux objets connectés, à la communication LoRa, au Raspberry Pi et à l’intégration entre matériel et logiciel.
+      </p>
+    </article>
+
+    <article class="skill-card">
+      <h3 data-fr="Base de données" data-en="Databases">
+        Base de données
+      </h3>
+
+      <p
+        data-fr="Création de tables, stockage d’informations, requêtes SQL simples et liaison entre une interface web et une base de données."
+        data-en="Creation of tables, data storage, simple SQL queries and connection between a web interface and a database.">
+        Création de tables, stockage d’informations, requêtes SQL simples et liaison entre une interface web et une base de données.
+      </p>
+    </article>
+
+    <article class="skill-card">
+      <h3 data-fr="Communication professionnelle" data-en="Professional communication">
+        Communication professionnelle
+      </h3>
+
+      <p
+        data-fr="Préparation d’un entretien, rédaction de messages professionnels, présentation orale, travail en groupe et synthèse d’informations."
+        data-en="Interview preparation, writing professional messages, oral presentation, teamwork and information synthesis.">
+        Préparation d’un entretien, rédaction de messages professionnels, présentation orale, travail en groupe et synthèse d’informations.
+      </p>
+    </article>
+
+  </section>
+
+  <h3 data-fr="Outils utilisés" data-en="Tools used">
+    Outils utilisés
+  </h3>
+
+  <div class="tags">
+    <span>Cisco Packet Tracer</span>
+    <span>Wireshark</span>
+    <span>Linux</span>
+    <span>Raspberry Pi</span>
+    <span>HTML/CSS</span>
+    <span>PHP</span>
+    <span>MySQL</span>
+    <span>Python</span>
+    <span>Canva</span>
+  </div>
+
+</main>
+
+<footer>
+  <p data-fr="© 2026 Ilman — Portfolio BUT Réseaux et Télécommunications"
+     data-en="© 2026 Ilman — Networks and Telecommunications Portfolio">
+    © 2026 Ilman — Portfolio BUT Réseaux et Télécommunications
+  </p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
